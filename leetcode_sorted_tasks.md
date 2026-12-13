@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 32
-❌ - 85
+✅ - 33
+❌ - 84
 ```
 
 ✅2. Add Two Numbers
@@ -1204,10 +1204,12 @@ https://leetcode.com/problems/accounts-merge/
 
 ---
 
-❌739. Daily Temperatures
+✅739. Daily Temperatures
 https://leetcode.com/problems/daily-temperatures/
 
-
+пока стек не пустой и температура на вершине <= текущей то извлекаем  
+если по итогу цикла стек остался пустым то записываем 0 в answer и кладем индекс i  
+если стек не пустой то в answer записываем st.top() - i и кладем i
 
 ---
 
@@ -1277,7 +1279,7 @@ https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/
 
 ## 🟡Hard
 ```
-✅ - 1
+✅ - 2
 ❌ - 14
 ```
 
