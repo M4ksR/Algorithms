@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 33
-❌ - 84
+✅ - 34
+❌ - 83
 ```
 
 ✅2. Add Two Numbers
@@ -798,10 +798,11 @@ https://leetcode.com/problems/sort-list/
 
 ---
 
-❌150. Evaluate Reverse Polish Notation
+✅150. Evaluate Reverse Polish Notation
 https://leetcode.com/problems/evaluate-reverse-polish-notation/
 
-
+если число - кладем в стек
+если знак - извлекаем number2 и number1 из стека и выполняем действие
 
 ---
 
