@@ -1228,10 +1228,10 @@ https://leetcode.com/problems/maximize-distance-to-closest-person/
 
 ---
 
-❌912. Sort an Array
+✅912. Sort an Array
 https://leetcode.com/problems/sort-an-array/
 
-
+реализовать merge sort
 
 ---
 
