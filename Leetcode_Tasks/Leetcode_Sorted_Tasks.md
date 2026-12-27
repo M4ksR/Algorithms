@@ -791,10 +791,17 @@ https://leetcode.com/problems/lru-cache/
 
 ---
 
-❌148. Sort List
+✅148. Sort List
 https://leetcode.com/problems/sort-list/
 
+если root или root->next равны nullptr то возвращаем root  
+иначе создаем 2 указателя - slow и fast и ищем середину списка  
 
+берем указатель на левую часть left = root  
+берем указатель на правую часть right = mid->next  
+
+разрываем список посередине mid->next = nullptr  
+и сортируем эти 2 части рекурсивно а затем выполняем слияние  
 
 ---
 
