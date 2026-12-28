@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 38
-❌ - 79
+✅ - 39
+❌ - 78
 ```
 
 ✅2. Add Two Numbers
@@ -466,8 +466,10 @@ https://leetcode.com/problems/next-permutation/
 ✅33. Search in Rotated Sorted Array
 https://leetcode.com/problems/search-in-rotated-sorted-array/
 
-сначала находим l и r - индексы перехода где nums[l] > nums[r]  
-затем запускаем бинарный поиск от 0 до r и от l до n-1  
+сначала находим переход между отсортированными частями  
+если массив полностью отсортирован запускаем бинарный поиск на весь массив  
+если искомое число >= первого элемента то запускаем бинарный поиск в левой части  
+иначе запускаем бинарный поиск в правой части  
 
 ---
 
@@ -813,10 +815,12 @@ https://leetcode.com/problems/evaluate-reverse-polish-notation/
 
 ---
 
-❌153. Find Minimum in Rotated Sorted Array
+✅153. Find Minimum in Rotated Sorted Array
 https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
 
-
+сначала находим точку перехода  
+если массив полностью отсортирован то возвращаем первый элемент  
+иначе возвращаем элемент находящийся на индексе правого указателя
 
 ---
 
@@ -856,7 +860,6 @@ n! = 1 \times 2 \times 3 \times 4 \times 5 \times ... \times n
 ...  
 
 поэтому достаточно посчитать сколько чисел кратных 5, 25, 125...
-
 
 ---
 
