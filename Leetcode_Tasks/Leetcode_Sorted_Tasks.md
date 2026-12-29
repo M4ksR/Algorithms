@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 39
-❌ - 78
+✅ - 41
+❌ - 76
 ```
 
 ✅2. Add Two Numbers
@@ -489,17 +489,21 @@ https://leetcode.com/problems/count-and-say/
 
 ---
 
-❌39. Combination Sum
+✅39. Combination Sum
 https://leetcode.com/problems/combination-sum/
 
-
+используя backtracking на каждом рекурсивном вызове у нас стоит выбор:  
+1 взять текущее число  
+2 взять одно из последующих чисел  
 
 ---
 
-❌40. Combination Sum II
+✅40. Combination Sum II
 https://leetcode.com/problems/combination-sum-ii/
 
-
+используя backtracking на каждом рекурсивном вызове у нас выбор только из  
+последующих чисел. но после каждой итерации цикла нужно проверять что следующее  
+число отлично от текущего
 
 ---
 
