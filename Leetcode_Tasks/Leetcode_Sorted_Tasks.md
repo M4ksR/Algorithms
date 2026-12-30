@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 41
-❌ - 76
+✅ - 45
+❌ - 72
 ```
 
 ✅2. Add Two Numbers
@@ -741,10 +741,14 @@ https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
 
 ---
 
-❌128. Longest Consecutive Sequence
+✅128. Longest Consecutive Sequence
 https://leetcode.com/problems/longest-consecutive-sequence/
 
-
+перекладываем все элементы массива в множество. проходимся по элементам множества  
+если "элемент - 1" в множестве отсутствует - то текущий элемент не имеет предшественников  
+значит есть смысл рассматривать его как начинающуюся последовательность  
+в таком случае постепенно прибавляем к нему по 1 проверяем наличие в множестве  
+и увеличиваем счетчик
 
 ---
 
@@ -835,10 +839,11 @@ https://leetcode.com/problems/min-stack/
 
 ---
 
-❌167. Two Sum II - Input Array Is Sorted
+✅167. Two Sum II - Input Array Is Sorted
 https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
 
-
+устанавливаем два указателя на начало и конец. если текущая сумма больше  
+сдвигаем правый указатель если текущая сумма меньше - левый
 
 ---
 
@@ -1018,10 +1023,21 @@ https://leetcode.com/problems/perfect-squares/
 
 ---
 
-❌300. Longest Increasing Subsequence
+✅300. Longest Increasing Subsequence
 https://leetcode.com/problems/longest-increasing-subsequence/
 
+создаем массив tails в котором будем хранить подпоследовательности. берем число  
+из исходного массива и находим в tails первое элемент который >= чем выбранное число  
+если такой элемент нашелся то заменяем его на выбранное число иначе вставляем  
+выбранное число в конец tails
 
+количество элементов в tails - длина наибольшего подмножества
+
+[10 9 2 5 3 7 101 18]
+
+tails = {10} → {9} → {2} → {2 5} → {2 3} → {2 3 7} → {2 3 7 101} → {2 3 7 18}  
+
+Ответ 4
 
 ---
 
@@ -1342,8 +1358,8 @@ https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/
 
 ## 🟡Hard
 ```
-✅ - 2
-❌ - 14
+✅ - 3
+❌ - 13
 ```
 
 ✅4. Median of Two Sorted Arrays
@@ -1399,10 +1415,15 @@ https://leetcode.com/problems/n-queens/
 
 ---
 
-❌76. Minimum Window Substring
+✅76. Minimum Window Substring
 https://leetcode.com/problems/minimum-window-substring/
 
-
+создаем массив количества элементов в строке t и переменную которая будет хранить  
+количество недостающих элементов. проходимся по всем элементам строки s и вычитаем  
+по единице из массива количеств. если в ячейке было положительное значение то  
+уменьшаем waiting на единицу. когда waiting станет равен 0 начинаем двигать левую  
+границу постепенно возвращая убранные элементы в массив количеств и увеличиваем  
+waiting если значение в этом массиве >= 0
 
 ---
 
