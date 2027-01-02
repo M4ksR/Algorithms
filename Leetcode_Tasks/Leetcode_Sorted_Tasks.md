@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 46
-❌ - 71
+✅ - 48
+❌ - 69
 ```
 
 ✅2. Add Two Numbers
@@ -1097,10 +1097,11 @@ https://leetcode.com/problems/insert-delete-getrandom-o1/
 
 ---
 
-❌394. Decode String
+✅394. Decode String
 https://leetcode.com/problems/decode-string/
 
-
+если встретили цифру то собираем число и рекурсивно вызываем поиск повторяющейся строки  
+если встретили букву то складываем ее в строку  
 
 ---
 
@@ -1153,10 +1154,12 @@ https://leetcode.com/problems/find-all-anagrams-in-a-string/
 
 ---
 
-❌443. String Compression
+✅443. String Compression
 https://leetcode.com/problems/string-compression/
 
-
+храним указатель на левую свободную позицию  
+проходимся по элементам и считаем их количество. после подсчета записываем  
+их на левую позицию и сдвигаем указатель  
 
 ---
 
